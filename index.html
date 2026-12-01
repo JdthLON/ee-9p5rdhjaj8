@@ -135,9 +135,33 @@
   addEventListener('beforeprint', function () { document.body.style.zoom = ''; });
   addEventListener('afterprint', fitToWindow);
 </script>
+<style>
+  .ground--boxes { flex: 1 1 auto; }
+  .cols3 { display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; }
+  .box ul { list-style:none; }
+  .box ul li { padding-left: 2.4mm; position:relative; margin-top: 0.7mm; }
+  .box ul li::before { content:""; position:absolute; left:0; top:1.3mm; width:1mm; height:1mm; border-radius:50%; background: var(--teal-line); }
+  .num { font-family: var(--sans); font-weight:700; color: var(--teal-text); margin-right: 1mm; }
+  .cmp { width:100%; border-collapse: collapse; margin-top: 1.2mm; font-size: 6.4pt; line-height:1.2; }
+  .cmp th, .cmp td { border-top: 0.2mm solid var(--rule); padding: 0.6mm 0.8mm; text-align:left; vertical-align: top; }
+  .cmp th { color: var(--teal-text); font-weight:600; }
+  .cmp td:last-child { font-weight:600; }
+  .next { margin-top: 1.2mm; padding: 1.4mm 2mm; background: var(--box-on-page); border-radius: 1.6mm; border: 0.2mm solid var(--rule); }
+  .shot { display:block; width:100%; border: 0.2mm solid var(--rule); border-radius: 1.2mm; margin-top: 1.4mm; }
+  .logos.em { gap: 2.6mm; flex-wrap: nowrap; }
+  .logos.em img { height: 3mm; max-width: 19mm; object-fit: contain; }
+  .logos.em img[alt="London Business School"] { height: 5mm; }
+  .box { padding: 1.7mm 2.5mm 1.8mm; }
+  .box h2 { margin: 0.5mm 0 0.9mm; }
+  .col { gap: 2.4mm; }
+  .ground--foot { padding: 1.4mm 12mm 2.6mm; }
+  .ground--mission { padding: 1.8mm 12mm; }
+  .experts { margin-top: 1.4mm; font-size: 7.1pt; color: var(--ink); }
+  .experts b { color: var(--teal-text); }
+</style>
 </head>
 <body data-team="both">
-
+<!-- v2, 1 December 2026, for the Global Final in Budapest. Structured by the organiser's pitch topics. -->
 <div class="ground ground--warm ground--banner">
 <header class="top">
   <div class="brand">
@@ -151,7 +175,7 @@
     </svg>
     <div class="wordmark">Expand <span>Education</span></div>
   </div>
-  <p class="kicker">We are building programmes that teach leadership as a function of biology.</p>
+  <p class="kicker">Longevity software for women in leadership: programmes that teach leadership as a function of biology.</p>
 </header>
 
 <h1>The Female CEO Operating System</h1>
@@ -159,126 +183,100 @@
 <hr class="hook-rule">
 </div>
 
-<div class="ground ground--page ground--programme">
-<section class="band" aria-label="The programme at a glance">
-  <div class="label">The programme, designed as thirteen weeks online, in three parts</div>
-  <svg viewBox="0 0 1860 150" role="img" aria-label="Part one, her own operating system; part two, the transition windows; part three, the company she leads">
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif">
-      
-      <rect x="2" y="2" width="580" height="146" rx="16" fill="none" stroke="#3d8b8b" stroke-width="2.5"/>
-      <circle cx="54" cy="44" r="24" fill="none" stroke="#3d8b8b" stroke-width="2.5"/>
-      <text x="54" y="53" text-anchor="middle" font-family="Baskerville, Georgia, serif" font-size="26" font-weight="600" fill="#2a6b6b">I</text>
-      <text x="90" y="54" font-size="31" font-weight="650" fill="#1a1a1a">Her own operating system</text>
-      <text x="30" y="100" font-size="24" fill="#55585c">Hormone biology, sleep, nutrition, data</text>
-      <text x="30" y="131" font-size="24" fill="#55585c">and wearables, training, cognition, environment</text>
-      <path d="M594 75 H 626 M614 63 L 628 75 L 614 87" fill="none" stroke="#3d8b8b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      
-      <rect x="640" y="2" width="580" height="146" rx="16" fill="none" stroke="#3d8b8b" stroke-width="2.5"/>
-      <circle cx="692" cy="44" r="24" fill="none" stroke="#3d8b8b" stroke-width="2.5"/>
-      <text x="692" y="53" text-anchor="middle" font-family="Baskerville, Georgia, serif" font-size="26" font-weight="600" fill="#2a6b6b">II</text>
-      <text x="728" y="54" font-size="31" font-weight="650" fill="#1a1a1a">The transition windows</text>
-      <text x="668" y="100" font-size="24" fill="#55585c">The cycle, perimenopause and menopause,</text>
-      <text x="668" y="131" font-size="24" fill="#55585c">and decisions about hormone therapy</text>
-      <path d="M1232 75 H 1264 M1252 63 L 1266 75 L 1252 87" fill="none" stroke="#3d8b8b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      
-      <rect x="1278" y="2" width="580" height="146" rx="16" fill="none" stroke="#3d8b8b" stroke-width="2.5"/>
-      <circle cx="1330" cy="44" r="24" fill="none" stroke="#3d8b8b" stroke-width="2.5"/>
-      <text x="1330" y="53" text-anchor="middle" font-family="Baskerville, Georgia, serif" font-size="26" font-weight="600" fill="#2a6b6b">III</text>
-      <text x="1366" y="54" font-size="31" font-weight="650" fill="#1a1a1a">The company she leads</text>
-      <text x="1306" y="100" font-size="24" fill="#55585c">The business case, workplace design, and</text>
-      <text x="1306" y="131" font-size="24" fill="#55585c">a culture that accounts for female biology</text>
-    </g>
-  </svg>
-</section>
-</div>
 
-<div class="ground ground--warm ground--boxes">
-<div class="cols">
+<div class="ground ground--page ground--boxes">
+<div class="cols3">
   <div class="col">
     <section class="box">
-      <div class="label">The problem, and why now</div>
+      <div class="label"><span class="num">1</span>Problem</div>
       <h2>The last chapter, first</h2>
-      <p>Every woman who lives long enough goes through menopause. Every single one, no exceptions. It is not a risk factor and it is not a subgroup: it is the entire female half of a workforce, on a schedule nobody can opt out of. And for the thirty or forty years before it, she is cycling. <strong>Two completely different sets of problems, and neither of them is nothing.</strong></p>
-      <p><strong>Both reach work.</strong> In the UK, 69% of working women with period symptoms say they have had a negative impact at work, and 49% never tell their manager when an absence is period-related.<sup>1</sup></p>
-      <p><strong>And some leave.</strong> 17% of UK working women with menopause symptoms have considered leaving work for lack of support, and a further 6% have left.<sup>2</sup></p>
-      <p>Beneath both run the levers every leader depends on, every day: sleep, energy, focus, judgement.</p>
-      <p>Nearly a third of UK organisations (29%) plan to introduce a menopause policy.<sup>3</sup> A company that has written a menopause policy has addressed the last chapter of a book it hasn’t read.</p>
+      <p>Every woman who lives long enough goes through menopause, and for thirty or forty years before it she is cycling. <strong>It is not a subgroup: it is the entire female half of a workforce, on a schedule nobody can opt out of.</strong></p>
+      <p><strong>Both reach work.</strong> In the UK, 69% of working women with period symptoms say they have had a negative impact at work.<sup>1</sup> <strong>And some leave:</strong> 17% of UK working women with menopause symptoms have considered leaving for lack of support, and a further 6% have left.<sup>2</sup></p>
+      <p>Beneath both run the levers every leader depends on: sleep, energy, focus, judgement. 29% of UK organisations plan a menopause policy.<sup>3</sup> <strong>A company that has written one has addressed the last chapter of a book it hasn’t read.</strong></p>
+    </section>
+    <section class="box">
+      <div class="label"><span class="num">3</span>Market</div>
+      <h2>15 million women managers</h2>
+      <p><strong>Nearly 15 million women are managers across Europe, the US and the Gulf, and 39 million worldwide.</strong><sup>4</sup> First market: the UK and continental Europe.</p>
+      <table class="cmp">
+        <tr><th></th><th>Bus. school</th><th>Check-up</th><th>Expand Education</th></tr>
+        <tr><td>Leadership</td><td>The core</td><td>Not covered</td><td>The core</td></tr>
+        <tr><td>Her biology</td><td>Rarely</td><td>Measured</td><td>Measured, taught</td></tr>
+        <tr><td>Clinical access</td><td>None</td><td>One clinic</td><td>Clinics, referrals</td></tr>
+      </table>
+      <p style="margin-top:1.2mm;">The category is forming: Harvard and NUS are both building longevity programmes for executives.</p>
     </section>
   </div>
-
   <div class="col">
     <section class="box">
-      <div class="label">What we are building</div>
-      <h2>Biology as technology</h2>
-      <p><strong>The Female CEO Operating System is designed around female biology.</strong></p>
-      <p>Every woman can run her own experiments on her own data: a baseline, one change, a comparison. In one exercise she plans the state she wants to be in for the moments that matter most: a board meeting, an investor meeting, a hiring decision, a redundancy conversation.</p>
-      <p class="close">Education, not clinical care: we describe the evidence and never make a recommendation. What each woman does with it, she decides with her clinician.</p>
+      <div class="label"><span class="num">2</span>Solution</div>
+      <h2>Software, not a training course</h2>
+      <p><strong>We are building longevity software.</strong> Our learning platform is built and running: cohorts, lessons, progress, payments, and a question tool that answers only from our own cited evidence. <strong>The Female CEO Operating System is the first programme on it.</strong></p>
+      <p>Thirteen weeks online, in three parts: <strong>her own operating system</strong> (sleep, nutrition, training, cognition, data and wearables); <strong>the transition windows</strong> (the cycle, perimenopause, menopause); and <strong>the company she leads</strong>. Each week she makes one change, measures it on her own data, and keeps what works, ending in her own plan.</p>
+      <p class="close">Education, not clinical care: medical decisions she takes with her clinician.</p>
     </section>
     <section class="box">
-      <div class="label">Who it is for</div>
-      <h2>For women in leadership</h2>
-      <p>Women who run a P&amp;L, lead a whole function or founded their company, and women whose next move is into one of these roles. Self-funded, or paid for by the company they lead.</p>
-      <p><strong>The market:</strong> nearly 15 million women are managers across Europe, the US and the Gulf, and 39 million worldwide.<sup>4</sup> <strong>Our first market:</strong> the UK and continental Europe.</p>
+      <div class="label"><span class="num">4</span>Business model</div>
+      <h2>Employers pay, seats scale</h2>
+      <p><strong>€8,000 per participant;</strong> founding cohorts €4,000. Employers pay from leadership development budgets, for a private cohort of their own leaders. <strong>One cohort of 25: €200,000.</strong></p>
+      <p>Priced between what buyers already pay: Oxford’s online senior leadership programme (€7,683) and an executive health assessment (€2,300 to €7,000).<sup>5</sup> <strong>Once lessons are created, each extra seat costs almost nothing.</strong> One platform, several programmes: CEO Lifespan (€5,000) is next.</p>
     </section>
   </div>
-
   <div class="col">
     <section class="box">
-      <div class="label">Where it stands</div>
-      <h2>Close to launch</h2>
-      <p>The learning platform is already built and the curriculum is drafted. <strong>First cohorts are planned for early 2027.</strong></p>
-      <p>The plan: the first cohorts taught live and built with our first clients, then recorded teaching with live Q&amp;A; each extra seat costs almost nothing to deliver.</p>
-      <p>Accepted into the OX1 (Oxford University) and London School of Economics Generate incubators for their 2026/27 cohorts.</p>
+      <div class="label"><span class="num">5</span>Marketing and sales strategy</div>
+      <h2>Employers and business schools</h2>
+      <p>Sell to big employers, then through multipliers that sell to their own members: business schools, executive and alumni networks, and our podcast. <strong>Traction so far:</strong></p>
+      <ul>
+        <li><strong>UBS:</strong> in talks, for its own leaders and for cohorts for its wealth clients.</li>
+        <li><strong>HSBC:</strong> a leader reporting to its executive committee has offered to beta-test.</li>
+        <li><strong>EY:</strong> invited to pitch at its Corporate Health Day for the Nordics, Copenhagen Health Week, January 2027.</li>
+        <li><strong>London School of Economics:</strong> LSE Generate incubator; talks with LSE Executive Education; a joint event with LSE Generate agreed for early 2027.</li>
+        <li><strong>Oxford University:</strong> OX1 incubator; in discussions with Saïd Business School executive education.</li>
+        <li><strong>Faculty:</strong> LSE academics, one now visiting at Harvard, interested in being involved in teaching.</li>
+      </ul>
     </section>
     <section class="box">
-      <div class="label">What the prize would do</div>
-      <h2>Introductions, then reach</h2>
-      <p><strong>Introductions first:</strong> to women in leadership, founders included, for research conversations that shape the programme, and to companies that support the women who work in them and can sponsor their places.</p>
-      <p><strong>Then the money, for reach:</strong> making sure the right women hear about it. The mentoring would sharpen that route.</p>
+      <div class="label"><span class="num">6</span>Investment</div>
+      <h2>Lean now, pre-seed next</h2>
+      <p><strong>Built with no outside capital:</strong> platform running, curriculum drafted, first cohorts early 2027.</p>
+      <p><strong>Next: a pre-seed round in 2027</strong>, once the first employer cohorts are sold and measured, to scale sales and reach. The prize would fund that reach now.</p>
     </section>
   </div>
 </div>
 </div>
 
-<div class="ground ground--page ground--team">
+<div class="ground ground--warm ground--team">
 <section class="team">
-  <div class="label">Who is building it</div>
+  <div class="label"><span class="num">7</span>Team</div>
   <div class="people">
     <div class="person judith">
       <h3>Judith Mueller<span class="role">Founder and CEO</span></h3>
       <div class="logos"><img src="img/oxford.png" alt="University of Oxford"><img src="img/lse.png" alt="London School of Economics"><img class="tall" src="img/starwood.png" alt="Starwood Capital Group"></div>
-      <p>Economist (London School of Economics, Oxford University) with 20 years across private equity, family offices and entrepreneurship. Nine years as Chief of Staff and Venture Builder to the founder of a €1bn single family office, helping it set up its pan-European private equity business: €6bn transacted in her time. Earlier, a Starwood Capital subsidiary.</p>
-      <ul class="roles">
-        <li><b>In longevity:</b> co-founded Longevity Week Berlin; built events with Google Berlin on longevity start-ups and on women’s health; speaker and moderator at Founders Longevity Forum and Longevity Show London; keynote, <i>How Billionaires Die</i>, Campden Wealth.</li>
-        <li><b>Judge:</b> Women’s Health Horizons London Pitch Competition, Royal College of Obstetricians and Gynaecologists, 2026.</li>
-        <li><b>Host:</b> Biohacking Eve, a podcast that gives a platform to scientists and founders who go deep on women’s health.</li>
-      </ul>
+      <p>Economist (London School of Economics, Oxford University), 20 years across private equity, family offices and entrepreneurship. Nine years as Chief of Staff and Venture Builder to the founder of a €1bn single family office: €6bn transacted in her time. Co-founded Longevity Week Berlin; judge, Women’s Health Horizons pitch competition, 2026; host, Biohacking Eve podcast.</p>
     </div>
-    
     <div class="person emilian">
       <h3>Emilian Popa<span class="role">CTO</span></h3>
-      <div class="logos"><img class="wide" src="img/columbia.png" alt="Columbia Business School"><img src="img/lbs.png" alt="London Business School"><img class="thin" src="img/sciencespo.png" alt="Sciences Po"></div>
-      <div class="logos"><img class="xwide" src="img/rocket.png" alt="Rocket Internet"><img class="wide" src="img/gates.png" alt="Gates Foundation"></div>
-      <p>Serial healthcare entrepreneur. Founded Ilara Health, which brought diagnostics into primary care clinics in Kenya and held a Gates Foundation grant. Earlier, on the founding teams of Rocket Internet ventures. He has built and run longevity clinics in several countries.</p>
-      <p>He built the platform the programme will run on.</p>
+      <div class="logos em"><img src="img/columbia.png" alt="Columbia Business School"><img src="img/lbs.png" alt="London Business School"><img src="img/sciencespo.png" alt="Sciences Po"><img src="img/rocket.png" alt="Rocket Internet"><img src="img/gates.png" alt="Gates Foundation"><img src="img/antler.svg" alt="Antler"></div>
+      <p>Serial healthcare entrepreneur: founded Ilara Health (diagnostics in Kenyan primary care, Gates Foundation grant); founding teams of Rocket Internet ventures; Entrepreneur in Residence at Antler, London. Has built and run longevity clinics in several countries. <strong>Built our platform.</strong></p>
     </div>
-    
   </div>
+  <p class="experts"><b>Behind the curriculum:</b> clinical expertise on four continents; a referral network of 177 longevity clinics, from Singapore to New York; an advisory board being formed; every module reviewed by an independent clinician before it is taught.</p>
 </section>
 </div>
 
-<div class="ground ground--warm ground--mission">
+<div class="ground ground--page ground--mission">
 <section class="mission">
   <div class="bar"></div>
-  <blockquote>My personal mission is to give one gigayear of healthy lifespan to humanity, by enabling others. That’s why I co-founded Longevity Week Berlin, why I started my podcast, and why I’m building Expand Education: if the people at the top understand their own health, they live healthier lives.
+  <blockquote>My personal mission is to give one gigayear of healthy lifespan to humanity, by enabling others: leaders who understand their own health set how their companies work.
     <cite>Judith Mueller</cite>
   </blockquote>
 </section>
 </div>
 
-<div class="ground ground--page ground--foot">
+<div class="ground ground--warm ground--foot">
 <footer>
-  <p class="notes"><span>1</span>CIPD, <i>Menstruation and support at work</i>, November 2023: 2,060 UK working women; the 69% among those with menstrual symptoms. <span>2</span>CIPD, <i>Menopause in the workplace</i>, October 2023: UK working women aged 40 to 60 with menopause symptoms, n=1,531. <span>3</span>CIPD and Simplyhealth, <i>Health and wellbeing at work</i>, September 2023: HR and people professionals answering for 918 UK organisations, base 698. <span>4</span>ILO modelled estimates, November 2025, women managers (ISCO-08 group 1), 2025: EU-27, UK, Switzerland, Norway, the US and the six Gulf states; world 38.9 million.</p>
+  <p class="notes"><span>1</span>CIPD, <i>Menstruation and support at work</i>, November 2023: 2,060 UK working women; the 69% among those with menstrual symptoms. <span>2</span>CIPD, <i>Menopause in the workplace</i>, October 2023: UK working women aged 40 to 60 with menopause symptoms, n=1,531. <span>3</span>CIPD and Simplyhealth, <i>Health and wellbeing at work</i>, September 2023: 918 UK organisations, base 698. <span>4</span>ILO modelled estimates, November 2025, women managers (ISCO-08 group 1): EU-27, UK, Switzerland, Norway, the US and the six Gulf states; world 38.9 million. <span>5</span>Oxford's programme page and our price research, October 2026.</p>
   <p class="imprint"><span class="who">Expand Education: founded as a venture in 2026; not yet incorporated.</span><span class="mail">Judith Mueller · <a href="mailto:judith@expand.health">judith@expand.health</a></span></p>
 </footer>
 </div>
