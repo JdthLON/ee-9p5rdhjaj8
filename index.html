@@ -148,7 +148,7 @@
   .cmp td:last-child { font-weight:600; }
   .next { margin-top: 1.2mm; padding: 1.4mm 2mm; background: var(--box-on-page); border-radius: 1.6mm; border: 0.2mm solid var(--rule); }
   .shot { display:block; width:100%; border: 0.2mm solid var(--rule); border-radius: 1.2mm; margin-top: 1.4mm; }
-  .logos.em { gap: 2.6mm; flex-wrap: nowrap; }
+  .logos.em { gap: 2.6mm; flex-wrap: wrap; row-gap: 1.2mm; }
   .logos.em img { height: 3mm; max-width: 19mm; object-fit: contain; }
   .logos.em img[alt="London Business School"] { height: 5mm; }
   .box { padding: 1.7mm 2.5mm 1.8mm; }
@@ -158,6 +158,7 @@
   .ground--mission { padding: 1.8mm 12mm; }
   .lead { font-family: var(--sans); font-size: 10.4pt; line-height: 1.3; margin-top: 1.6mm; color: var(--ink); }
   .lead b { color: var(--teal-text); font-weight: 650; }
+  .people { grid-template-columns: 1.35fr 1fr !important; }
   .experts { margin-top: 1.4mm; font-size: 7.1pt; color: var(--ink); }
   .experts b { color: var(--teal-text); }
 </style>
@@ -174,7 +175,7 @@
 </style>
 </head>
 <body data-team="both">
-<!-- v5, 2 December 2026, for the Global Final. Built on the 30 October page: FCOS headline, the three parts, the business school for longevity; an In short strip; the seven pitch topics. -->
+<!-- v6, 2 December 2026, Judith's comments: the UK beachhead, two further programmes explained, London School of Economics and Oxford University in full, €8,000 only, 'to deliver', team cell and bios. v5, 2 December 2026, for the Global Final. Built on the 30 October page: FCOS headline, the three parts, the business school for longevity; an In short strip; the seven pitch topics. -->
 <div class="ground ground--warm ground--banner">
 <header class="top">
   <div class="brand">
@@ -233,12 +234,12 @@
 <div class="ground ground--warm ground--insh">
 <div class="label" style="margin-bottom:1.2mm;">In short</div>
 <div class="insh">
-  <div><b>Price</b>€8,000 a seat; founding cohorts €4,000.</div>
+  <div><b>Price</b>€8,000 a seat.</div>
   <div><b>Who pays</b>Big employers first; individuals and founders too.</div>
-  <div><b>Customers</b>UBS, HSBC, LSE, Oxford Saïd, EY in conversation.</div>
-  <div><b>Why it scales</b>Built once as software: each extra seat costs us almost nothing.</div>
+  <div><b>In conversation</b>UBS, HSBC, EY, London School of Economics, Oxford University.</div>
+  <div><b>Why it scales</b>Built once as software: each extra seat costs us almost nothing to deliver.</div>
   <div><b>Technology</b>Our own platform, linked to our clinics and remote testing.</div>
-  <div><b>Team</b>CEO, CTO, marketing lead; clinicians review every module.</div>
+  <div><b>Team</b>CEO, CTO, clinicians review every module; marketing lead identified.</div>
 </div>
 </div>
 <div class="ground ground--page ground--boxes">
@@ -248,32 +249,29 @@
       <div class="label"><span class="num">1</span>Problem</div>
       <h2>Two transitions, one workforce</h2>
       <p>Every woman who lives long enough goes through menopause, and for thirty or forty years before it she is cycling. <strong>Both reach work:</strong> in the UK, 69% of working women with period symptoms say they have had a negative impact at work.<sup>1</sup></p>
-      <p><strong>For women in leadership the cost is visible:</strong> 17% of UK working women with menopause symptoms have considered leaving work for lack of support, and a further 6% have left.<sup>2</sup> Sleep, energy, focus and judgement are some of the levers every leader depends on.</p>
+      <p><strong>For women in leadership the cost is visible:</strong> 17% of UK working women with menopause symptoms have considered leaving work for lack of support, and a further 6% have left.<sup>2</sup></p>
+      <p><strong>Our beachhead: from April 2027, UK employers with 250 or more staff must publish an equality action plan that covers menopause.</strong><sup>3</sup> Most do not yet know what to put in it. This is where we come in, before adding other markets.</p>
     </section>
     <section class="box">
       <div class="label"><span class="num">3</span>Market</div>
       <h2>15 million women managers</h2>
-      <p>Nearly 15 million women are managers across Europe, the US and the Gulf, and 39 million worldwide.<sup>3</sup><br><strong>Rollout: UK, then Europe, the US and the Middle East.</strong></p>
-      <table class="cmp">
-        <tr><th></th><th>Bus. school</th><th>Check-up</th><th>Expand Education</th></tr>
-        <tr><td>Leadership</td><td>The core</td><td>Not covered</td><td>The core</td></tr>
-        <tr><td>Her biology</td><td>Rarely</td><td>Measured</td><td>Measured, taught</td></tr>
-      </table>
+      <p>Nearly 15 million women are managers across Europe, the US and the Gulf, and 39 million worldwide.<sup>4</sup><br><strong>Rollout: UK, then Europe, the US and the Middle East.</strong></p>
+      <p style="margin-top:1.2mm;"><strong>Competition:</strong> business schools teach leadership, not her biology; health check-ups measure her for a day. <strong>We do both, over thirteen weeks.</strong></p>
     </section>
   </div>
   <div class="col">
     <section class="box">
       <div class="label"><span class="num">2</span>Solution</div>
       <h2>Longevity as software</h2>
-      <p><span class="up">↑ The three parts above</span> are built as software: every lesson created once, on our own platform, so <strong>each extra seat costs us almost nothing.</strong></p>
+      <p><span class="up">↑ The three parts above</span> are built as software: every lesson created once, on our own platform, so <strong>each extra seat costs us almost nothing to deliver.</strong></p>
       <p>Each week she makes one change and measures it on her own data. <strong>She plans the state she wants to be in for the moments that matter most:</strong> a board meeting, an investor meeting, a hiring decision, a redundancy conversation.</p>
       <p><strong>Integrated with our own global network of longevity clinics</strong>, and remote testing with <strong>Nordic Laboratories</strong>.</p>
-      <p class="close">Education, not clinical care: medical decisions she takes with her clinician.</p>
+      <p><strong>Two further programmes planned</strong>, feeding the flagship: <strong>CEO Lifespan</strong>, for every senior leader; <strong>Opus Magnum</strong>, for professionals.</p>
     </section>
     <section class="box">
       <div class="label"><span class="num">4</span>Business model</div>
       <h2>Employers pay, seats scale</h2>
-      <p><strong>€8,000 a seat</strong> (founding cohorts €4,000); <strong>CEO Lifespan €5,000</strong>, on the same platform. Employers buy private cohorts from leadership budgets; business school partners sell to their own alumni.</p>
+      <p><strong>€8,000 a seat.</strong> Employers buy cohorts for their leaders from leadership development budgets; business school partners sell to their own alumni.</p>
       <p><strong>A cohort of 10: €80,000; of 25: €200,000.</strong> Started September 2026; <strong>first cohorts in early 2027.</strong></p>
     </section>
   </div>
@@ -284,24 +282,24 @@
       <p><strong>We focus on multipliers:</strong></p>
       <ul>
         <li><strong>Business school partnerships</strong></li>
-        <li><strong>Large corporates</strong>, for repeat cohorts and recurring revenue</li>
+        <li><strong>Large corporates:</strong> repeat cohorts, recurring revenue</li>
         <li><strong>Large professional networks</strong></li>
-        <li><strong>VC and PE firms</strong>, buying for their portfolio companies’ executives</li>
+        <li><strong>VC and PE firms</strong>, for their portfolio executives</li>
       </ul>
-      <p style="margin-top:1.4mm;"><strong>2.5 months in, in conversation with:</strong></p>
+      <p style="margin-top:1.4mm;"><strong>2.5 months since inception:</strong></p>
       <ul>
-        <li><strong>UBS and HSBC:</strong> strong interest; UBS for its leaders and its wealth clients.</li>
-        <li><strong>London School of Economics:</strong> commercial discussions as a potential partner; joint event, early 2027.</li>
-        <li><strong>Oxford Saïd Business School:</strong> executive education; OX1 incubator.</li>
-        <li><strong>EY:</strong> selected to present, Nordic Corporate Health Day, January 2027.</li>
-        <li><strong>Harvard and London School of Economics academics</strong> interested in being involved.</li>
+        <li><strong>UBS and HSBC:</strong> strong interest; UBS for its leaders and wealth clients.</li>
+        <li><strong>London School of Economics:</strong> commercial partnership talks; joint event scheduled, early 2027.</li>
+        <li><strong>Oxford University, Saïd Business School:</strong> executive education.</li>
+        <li><strong>EY:</strong> selected to present, Nordic Corporate Health Day, Jan 2027.</li>
+        <li><strong>Harvard and London School of Economics academics</strong> keen to be involved.</li>
       </ul>
     </section>
     <section class="box">
       <div class="label"><span class="num">6</span>Investment</div>
       <h2>Bootstrapped by choice</h2>
-      <p><strong>No outside capital; fixed costs under €2,000 a month.</strong> A cohort costs almost nothing in cash to teach, so <strong>each pays for itself.</strong></p>
-      <p><strong>Bootstrapped base case:</strong> €260,000 in 2027, about €1 million by 2029. <strong>Outside capital is optional:</strong> it would open Europe, the US and the Middle East in parallel.</p>
+      <p><strong>No outside capital; fixed costs under €2,000 a month; each cohort pays for itself.</strong> Bootstrapped base case: €260,000 in 2027, about €1 million by 2029.</p>
+      <p><strong>Outside capital is optional, but welcome to accelerate growth:</strong> Europe, the US and the Middle East in parallel.</p>
     </section>
   </div>
 </div>
@@ -313,21 +311,21 @@
     <div class="person judith">
       <h3>Judith Mueller<span class="role">Founder and CEO</span></h3>
       <div class="logos"><img src="img/oxford.png" alt="University of Oxford"><img src="img/lse.png" alt="London School of Economics"><img class="tall" src="img/starwood.png" alt="Starwood Capital Group"></div>
-      <p>Economist (London School of Economics, Oxford University); 20 years in private equity, family offices and entrepreneurship, nine as Chief of Staff and Venture Builder to a €1bn family office founder. Co-founded Longevity Week Berlin; hosts Biohacking Eve.</p>
+      <p>20 years in private equity, family offices and entrepreneurship; nine as Chief of Staff and Venture Builder to the founder of a €1bn family office. Co-founded Longevity Week Berlin; host of the Biohacking Eve podcast.</p>
     </div>
     <div class="person emilian">
       <h3>Emilian Popa<span class="role">CTO</span></h3>
-      <div class="logos em"><img src="img/columbia.png" alt="Columbia Business School"><img src="img/lbs.png" alt="London Business School"><img src="img/sciencespo.png" alt="Sciences Po"><img src="img/rocket.png" alt="Rocket Internet"><img src="img/gates.png" alt="Gates Foundation"><img src="img/antler.svg" alt="Antler"></div>
+      <div class="logos em"><img src="img/columbia.png" alt="Columbia Business School"><img src="img/lbs.png" alt="London Business School"><img src="img/sciencespo.png" alt="Sciences Po"><img src="img/rocket.png" alt="Rocket Internet"><img src="img/antler.svg" alt="Antler"><img src="img/gates.png" alt="Gates Foundation"></div>
       <p><strong>Built our platform.</strong> Serial healthcare entrepreneur: founded Ilara Health (Gates Foundation grant); Rocket Internet founding teams; Entrepreneur in Residence at Antler. Has built and run longevity clinics in several countries.</p>
     </div>
   </div>
-  <p class="experts"><b>Marketing lead identified,</b> with the exact profile we need: high-ticket education sales and cold outreach. <b>Behind the curriculum:</b> our own global network of longevity clinics; every module reviewed by an independent clinician before it is taught; an advisory board being formed.</p>
+  <p class="experts"><b>Marketing lead identified,</b> with the exact profile we need: high-ticket education sales and cold outreach. <b>Behind the curriculum:</b> our global clinic network; every module reviewed by an independent clinician.</p>
 </section>
 </div>
 
 <div class="ground ground--warm ground--foot">
 <footer>
-  <p class="notes"><span>1</span>CIPD, <i>Menstruation and support at work</i>, November 2023: 2,060 UK working women; the 69% among those with menstrual symptoms. <span>2</span>CIPD, <i>Menopause in the workplace</i>, October 2023: UK working women aged 40 to 60 with menopause symptoms, n=1,531. <span>3</span>ILO modelled estimates, November 2025, women managers (ISCO-08 group 1): EU-27, UK, Switzerland, Norway, the US and the six Gulf states; world 38.9 million. &nbsp;·&nbsp; <span style="font-style:normal;">Judith Mueller · judith@expand.health</span></p>
+  <p class="notes"><span>1</span>CIPD, <i>Menstruation and support at work</i>, Nov 2023: 2,060 UK working women; the 69% among those with symptoms. <span>2</span>CIPD, <i>Menopause in the workplace</i>, Oct 2023: UK working women aged 40 to 60 with symptoms, n=1,531. <span>3</span>Employment Rights Act 2025, s.33; GOV.UK timetable, 25 Nov 2026; draft regulations. <span>4</span>ILO modelled estimates, Nov 2025, women managers: EU-27, UK, Switzerland, Norway, the US, the Gulf states; world 38.9m. &nbsp;·&nbsp; <span style="font-style:normal;">Judith Mueller · judith@expand.health</span></p>
 </footer>
 </div>
 
